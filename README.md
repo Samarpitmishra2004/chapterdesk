@@ -1,5 +1,9 @@
 # Chapterdesk
 
+[Open Chapterdesk Studio](https://chapterdesk-studio.surprisingdonkey8.chatgpt.site) to study in a browser. For the hosted edition's code, local setup and pilot limits, see [Studio](./studio/README.md).
+
+## Desktop edition
+
 A local study library for CFA Levels I–III and FRM Parts I–II. Import a chapter, review the extracted reading and turn it into a consistent, source-labelled lesson. Browse by exam level and topic, hide solutions while you practice, and export a chapter to Markdown.
 
 ## Run locally
